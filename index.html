@@ -479,84 +479,70 @@
         <h2 class="text-xs font-pixel tracking-wider text-zinc-300 uppercase">
           skills
         </h2>
-        <div class="flex flex-wrap gap-2 text-xs">
-          <!-- Python -->
-          <span
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-borderSubtle bg-surface text-zinc-200 hover:border-zinc-500 transition-colors"
-          >
-            <span class="text-amber-400 text-xs">🐍</span>
-            <span>python</span>
-          </span>
-
-          <!-- FastAPI -->
-          <span
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-borderSubtle bg-surface text-zinc-200 hover:border-zinc-500 transition-colors"
-          >
-            <span class="text-emerald-400 font-bold">⚡</span>
-            <span>fastapi</span>
-          </span>
-
-          <!-- TypeScript -->
-          <span
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-borderSubtle bg-surface text-zinc-200 hover:border-zinc-500 transition-colors"
-          >
-            <span
-              class="bg-[#3178c6] text-black font-bold px-1 rounded-[2px] text-[10px] leading-tight"
-              >TS</span
-            >
-            <span>typescript</span>
-          </span>
-
-          <!-- Node.js -->
-          <span
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-borderSubtle bg-surface text-zinc-200 hover:border-zinc-500 transition-colors"
-          >
-            <span class="text-green-500">⬢</span>
-            <span>node.js</span>
-          </span>
-
-          <!-- Next.js -->
-          <span
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-borderSubtle bg-surface text-zinc-200 hover:border-zinc-500 transition-colors"
-          >
-            <span
-              class="bg-zinc-200 text-black font-bold px-1 rounded-full text-[9px] leading-tight"
-              >N</span
-            >
-            <span>next.js</span>
-          </span>
-
-          <!-- React -->
-          <span
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-borderSubtle bg-surface text-zinc-200 hover:border-zinc-500 transition-colors"
-          >
-            <span class="text-cyan-400">⚛</span>
-            <span>react</span>
-          </span>
-
-          <!-- PostgreSQL -->
-          <span
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-borderSubtle bg-surface text-zinc-200 hover:border-zinc-500 transition-colors"
-          >
-            <span class="text-blue-400 text-xs">🐘</span>
-            <span>postgresql</span>
-          </span>
-
-          <!-- Docker -->
-          <span
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-borderSubtle bg-surface text-zinc-200 hover:border-zinc-500 transition-colors"
-          >
-            <span class="text-sky-400 text-xs">🐳</span>
-            <span>docker</span>
-          </span>
-
-          <!-- Git -->
-          <span
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-borderSubtle bg-surface text-zinc-200 hover:border-zinc-500 transition-colors"
-          >
-            <span class="text-orange-500">⌥</span>
-            <span>git</span>
-          </span>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3 class="skill-group-label">python ecosystem</h3>
+            <ul class="skill-pills" aria-label="python ecosystem">
+              <li class="skill-pill">
+                <span class="skill-icon python" aria-hidden="true">Py</span
+                ><span>python</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-icon fastapi" aria-hidden="true">?</span
+                ><span>fastapi</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-icon flask" aria-hidden="true">Fl</span
+                ><span>flask</span>
+              </li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group-label">javascript & typescript</h3>
+            <ul class="skill-pills" aria-label="javascript &amp; typescript">
+              <li class="skill-pill">
+                <span class="skill-icon javascript" aria-hidden="true">JS</span
+                ><span>javascript</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-icon typescript" aria-hidden="true">TS</span
+                ><span>typescript</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-icon react" aria-hidden="true">?</span
+                ><span>react</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-icon nextjs" aria-hidden="true">N</span
+                ><span>next.js</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-icon nodejs" aria-hidden="true">?</span
+                ><span>node.js</span>
+              </li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group-label">databases & tools</h3>
+            <ul class="skill-pills" aria-label="databases &amp; tools">
+              <li class="skill-pill">
+                <span class="skill-icon postgresql" aria-hidden="true">Pg</span
+                ><span>postgresql</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-icon mongodb" aria-hidden="true">M</span
+                ><span>mongodb</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-icon docker" aria-hidden="true">?</span
+                ><span>docker</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-icon git" aria-hidden="true">?</span
+                ><span>git</span>
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
 

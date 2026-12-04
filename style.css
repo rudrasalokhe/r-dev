@@ -293,3 +293,106 @@ button:focus-visible {
     transition: none !important;
   }
 }
+
+/* Ecosystem groups retain the compact terminal skill badges. */
+.skill-groups {
+  display: grid;
+  gap: 22px;
+  padding-top: 4px;
+}
+.skill-group + .skill-group {
+  padding-top: 20px;
+  border-top: 1px solid #1b2225;
+}
+.skill-group-label {
+  margin: 0 0 11px;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  color: #82968f;
+}
+.skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 12px;
+  border: 1px solid #293335;
+  border-radius: 6px;
+  background: #101517;
+  color: #d8dedd;
+  font-size: 12px;
+  transition:
+    border-color 0.2s,
+    background 0.2s,
+    transform 0.2s;
+}
+.skill-pill:hover {
+  border-color: #40735e;
+  background: #14201b;
+  transform: translateY(-2px);
+}
+.skill-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  color: #80d6ba;
+}
+.skill-icon.javascript {
+  background: #e7cd5d;
+  color: #151911;
+  border-radius: 2px;
+  font-size: 10px;
+}
+.skill-icon.typescript {
+  background: #3178c6;
+  color: #091018;
+  border-radius: 2px;
+  font-size: 10px;
+}
+.skill-icon.react,
+.skill-icon.docker {
+  color: #63cee4;
+}
+.skill-icon.nextjs {
+  background: #dee4e4;
+  color: #111517;
+  border-radius: 50%;
+  font-size: 10px;
+}
+.skill-icon.nodejs,
+.skill-icon.mongodb {
+  color: #56ce84;
+}
+.skill-icon.fastapi {
+  color: #f7af67;
+}
+.skill-icon.flask {
+  color: #cbd4d9;
+  font-size: 11px;
+}
+.skill-icon.postgresql {
+  color: #8db0dc;
+  font-size: 11px;
+}
+.skill-icon.git {
+  color: #f08d66;
+  font-size: 19px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skill-pill:hover {
+    transform: none;
+  }
+}
